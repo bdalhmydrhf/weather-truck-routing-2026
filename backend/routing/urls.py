@@ -5,4 +5,4 @@ urlpatterns = [
     path("geocode", views.geocode, name="geocode"),
     path("plan", views.plan, name="plan"),
     path("health", views.health, name="health"),
-]
+] 
